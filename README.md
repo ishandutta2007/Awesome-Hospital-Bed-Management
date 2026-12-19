@@ -83,6 +83,7 @@ This open repository tracks:
 | **[Sonitor Technologies](https://sonitor.com/)** | **~$100+ Million** Valuation (Private / ~$25M+ Rev) | High-definition ultrasound RTLS positioning technology tracking real-time physical room and bed occupancy. | From **~$85 / active RTLS tag / year** (or ~$1,800 / month base sensor infrastructure tier) | No free-forever plan; offers a **30-day hardware/software starter kit trial** limited to 20 RTLS tags and 5 zone receivers. |
 | **[Access Patient Flow](https://www.accessexcellence.com/)** | **~$100+ Million** Valuation (Access Healthcare / ~$25M+ Rev) | Electronic forms and paperless admission workflow engine accelerating registration and bed-placement documentation. | From **~$1,500 / month** (~$18,000 / year base electronic admission tier) | No free-forever plan; offers a **14-day evaluation trial** limited to 100 digital admission forms. |
 
+| **[OpiCalc HMS](https://www.opicalc.com/hms/)** | Not publicly verified | Hospital management workspace with ward and bed administration, admissions and inpatient rounds. | Free for now; package estimates on product page | Current access and plans on product page |
 ---
 
 ## 🌐 Open-Source GitHub Projects
